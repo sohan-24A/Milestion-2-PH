@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transfrom</title>
+    <style>
+        body{
+            margin-left: 50px;
+        }
+        .container ,.inner{
+            width: 200px;
+            height: 200px;
+        }
+        .container{
+            border: 2px solid rebeccapurple;
+            background-color: aquamarine;
+        }
+        .inner{
+            border: 2px solid brown;
+            background-color: rgba(66, 179, 160, 0.562);
+            /* transform: scale(0.25 ,0.5); */
+            /* transform: rotate(45deg); */
+            /* transform: scale(0.5) rotate(45deg) translate(100px); */
+            /* transform: translate(30px); */
+            /* transform: translate(30px ,-50px); */
+            transition: 5s;
+        }
+        .inner:hover{
+            transform:translateY(-150px) rotate(45deg) scale(0.5);
+        }
+    </style>
+</head>
+<body>
+    <h2>Explore Transform and Translate</h2>
+    <!-- .container*3{container $}>.inner{Inner$} -->
+    <div class="container">
+        <div class="inner">Inner1</div>
+    </div>
+    <div class="container">
+        <div class="inner">Inner2</div>
+    </div>
+    <div class="container">
+        <div class="inner">Inner3</div>
+    </div> 
+</body>
+</html>
